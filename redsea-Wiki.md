@@ -17,4 +17,4 @@ The optional technical information about the codecs and client IDs can be found 
 
 
 ***
-This for is maintained by [burntscarr](https://github.com/burntscarr/).
+This fork is maintained by [burntscarr](https://github.com/burntscarr/).
