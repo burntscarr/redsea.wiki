@@ -18,7 +18,7 @@ python3 redsea.py auth add
 
 It will ask you which type of session. For a Desktop session, type `d` and press enter.
 
-The next prompt will be for your username which is your email. Type your email and press enter. The next prompt will be for your password. It will not be shown or stored in plaintext. Type your password and press enter. The final prompt will ask for a name, be sure to not use a space and name it something you will remember and that will signify that it is a Desktop session.
+The next prompt will ask for a name, be sure to not use a space and name it something you will remember and that will signify that it is a Desktop session. The next prompt will be for your username which is your email. Type your email and press enter. The next prompt will be for your password. It will not be shown or stored in plaintext. Type your password and press enter.
 
 ## TV Session
 A TV session has the ability to download MQA, and *Proper* Dolby Atmos. By "proper" I mean the EAC-3-JOC codec, which contains spatial audio objects. It cannot download regular FLAC, or AAC. Use a Desktop or Mobile session for those codecs. Here is how you would add a TV session:
@@ -30,7 +30,7 @@ python3 redsea.py auth add
 
 It will ask you which type of session. For a TV session, type `t` and press enter.
 
-The next part will present you a url to link your Tidal account. By following this link and using the link code to link your account, it will automatically grant access and redsea will prompt you for a name for the session. Be sure to not use a space and name it something you will remember and that will signify that it is a TV session.
+The next prompt will ask for a name, be sure to not use a space and name it something you will remember and that will signify that it is a Desktop session. The next part will present you a url to link your Tidal account. By following this link and using the link code to link your account, it will automatically grant access for redsea.
 
 ## Mobile Session
 A Mobile session has the ability to download MQA, FLAC, Sony 360 RA, *bad* Atmos files, and AAC. By "bad" Atmos files I mean it grabs AC-4 files which are a slightly wider version of a Stereo song. No objects are embedded on an AC-4 file and they are very useless without proper a decoder.
@@ -42,7 +42,7 @@ python3 redsea.py auth add
 
 It will ask you which type of session. For a Mobile session, type `m` and press enter.
 
-The next prompt will be for your username which is your email. Type your email and press enter. The next prompt will be for your password. It will not be shown or stored in plaintext. Type your password and press enter. The final prompt will ask for a name, be sure to not use a space and name it something you will remember and that will signify that it is a Mobile session.
+The next prompt will ask for a name, be sure to not use a space and name it something you will remember and that will signify that it is a Desktop session. The next prompt will be for your username which is your email. Type your email and press enter. The next prompt will be for your password. It will not be shown or stored in plaintext. Type your password and press enter.
 
 ## Web Session
 Web sessions are deprecated and will not work.
