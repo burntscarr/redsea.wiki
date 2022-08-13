@@ -1,1 +1,18 @@
-Welcome to the redsea wiki!
+# Welcome to redsea!
+Welcome to the Wiki for [redsea](https://github.com/burntscarr/redsea)! Note that this fork's name is stylized in all lowercase. The various guides will reflect that.
+
+# 01. Installation
+The guide for installing and/or updating redsea can be found [here](https://github.com/burntscarr/redsea/wiki/Installation-Guide).
+
+# 02. Adding a Session
+The guide for adding a redsea session can be found [here](https://github.com/burntscarr/redsea/wiki/Adding-a-Session).
+
+# 03. Commands
+The list of commands and what they do can be found [here](https://github.com/burntscarr/redsea/blob/master/readme.md#how-to-use).
+
+# 04. Technical Info
+The optional technical information about the codecs and client IDs can be found [here](https://github.com/burntscarr/redsea/wiki/Technical-Info).
+
+
+***
+This fork is maintained by [burntscarr](https://github.com/burntscarr/).
