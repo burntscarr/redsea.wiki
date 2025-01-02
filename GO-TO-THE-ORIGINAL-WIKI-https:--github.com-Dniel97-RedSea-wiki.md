@@ -1,0 +1,1 @@
+[https://github.com/Dniel97/RedSea/wiki](https://github.com/Dniel97/RedSea/wiki)
